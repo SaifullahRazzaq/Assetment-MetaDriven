@@ -1,0 +1,22 @@
+0 verbose cli /Users/waleedjawaid/.nvm/versions/node/v22.14.0/bin/node /Users/waleedjawaid/.nvm/versions/node/v22.14.0/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/waleedjawaid/.npmrc
+5 silly config load:file:/Users/waleedjawaid/Documents/Saif/Assetments/.npmrc
+6 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/etc/npmrc
+7 verbose title npm exec create-expo-app@latest .
+8 verbose argv "exec" "--" "create-expo-app@latest" "."
+9 verbose logfile logs-max:10 dir:/Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_03_02_817Z-
+10 verbose logfile /Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_03_02_817Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 http fetch GET 200 https://registry.npmjs.org/create-expo-app 397ms (cache revalidated)
+14 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+15 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+16 verbose cwd /Users/waleedjawaid/Documents/Saif/Assetments/mobile-app
+17 verbose os Darwin 25.2.0
+18 verbose node v22.14.0
+19 verbose npm  v10.9.2
+20 verbose exit 0
+21 info ok

@@ -1,0 +1,21 @@
+0 verbose cli /Users/waleedjawaid/.nvm/versions/node/v22.14.0/bin/node /Users/waleedjawaid/.nvm/versions/node/v22.14.0/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/var/folders/q_/b891mbxs7ydb46_yj2jq66zm0000gn/T/.create-expo-app/template-cache/.npmrc
+5 silly config load:file:/Users/waleedjawaid/Documents/Saif/Assetments/.npmrc
+6 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/etc/npmrc
+7 verbose title npm pack expo-template-default@latest
+8 verbose argv "pack" "expo-template-default@latest" "--json"
+9 verbose logfile logs-max:10 dir:/Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_03_05_968Z-
+10 verbose logfile /Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_03_05_968Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http cache https://registry.npmjs.org/expo-template-default 9ms (cache hit)
+13 http cache https://registry.npmjs.org/expo-template-default 3ms (cache hit)
+14 http cache https://registry.npmjs.org/expo-template-default/-/expo-template-default-54.0.59.tgz 0ms (cache hit)
+15 verbose cwd /private/var/folders/q_/b891mbxs7ydb46_yj2jq66zm0000gn/T/.create-expo-app/template-cache
+16 verbose os Darwin 25.2.0
+17 verbose node v22.14.0
+18 verbose npm  v10.9.2
+19 verbose exit 0
+20 info ok

@@ -1,0 +1,35 @@
+0 verbose cli /Users/waleedjawaid/.nvm/versions/node/v22.14.0/bin/node /Users/waleedjawaid/.nvm/versions/node/v22.14.0/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/waleedjawaid/.npmrc
+5 silly config load:file:/Users/waleedjawaid/.nvm/versions/node/v22.14.0/etc/npmrc
+6 verbose title npm exec create-expo-app@latest .
+7 verbose argv "exec" "--" "create-expo-app@latest" "."
+8 verbose logfile logs-max:10 dir:/Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_02_31_605Z-
+9 verbose logfile /Users/waleedjawaid/Documents/Saif/Assetments/.npm-cache/_logs/2026-01-21T22_02_31_605Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 http fetch GET 200 https://registry.npmjs.org/create-expo-app 832ms (cache miss)
+13 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+14 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+15 warn exec The following package was not found and will be installed: create-expo-app@3.5.3
+16 silly idealTree buildDeps
+17 silly fetch manifest create-expo-app@3.5.3
+18 silly packumentCache full:https://registry.npmjs.org/create-expo-app cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/create-expo-app 412ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/create-expo-app set size:undefined disposed:false
+21 silly placeDep ROOT create-expo-app@3.5.3 OK for:  want: 3.5.3
+22 silly reify moves {}
+23 silly audit bulk request { 'create-expo-app': [ '3.5.3' ] }
+24 http cache create-expo-app@https://registry.npmjs.org/create-expo-app/-/create-expo-app-3.5.3.tgz 1ms (cache hit)
+25 silly tarball no local data for create-expo-app@https://registry.npmjs.org/create-expo-app/-/create-expo-app-3.5.3.tgz. Extracting by manifest.
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 357ms
+27 silly audit report {}
+28 http fetch GET 200 https://registry.npmjs.org/create-expo-app/-/create-expo-app-3.5.3.tgz 1028ms (cache miss)
+29 verbose cwd /Users/waleedjawaid/Documents/Saif/Assetments
+30 verbose os Darwin 25.2.0
+31 verbose node v22.14.0
+32 verbose npm  v10.9.2
+33 verbose exit 1
+34 verbose code 1
